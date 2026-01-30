@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.srt
+*.zip
+.git/
+.venv/
+venv/
+.DS_Store
